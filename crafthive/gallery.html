@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | CraftHive</title>
+  <meta name="description" content="A selection of framed art, shadow boxes and handicrafts from CraftHive.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CraftHive</a>
+
+      <div class="header-actions">
+        <button class="button button--outline button--small" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+        <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-header">
+      <h1>Gallery</h1>
+      <p>A selection of work from the studio: custom framing, shadow boxes and handcrafted pieces.</p>
+    </div>
+
+    <section class="section" aria-label="Gallery">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter the gallery">
+          <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="framing" aria-pressed="false">Framing</button>
+          <button class="filter-button" type="button" data-filter="shadow" aria-pressed="false">Shadow boxes</button>
+          <button class="filter-button" type="button" data-filter="crafts" aria-pressed="false">Handicrafts</button>
+        </div>
+        <p class="gallery-status" id="gallery-status" role="status">Showing 7 pieces.</p>
+
+        <ul class="card-grid">
+          <li class="gallery-item" data-category="framing">
+            <figure class="card">
+              <img src="images/work-1.png" alt="Five botanical prints mounted on cream mat in a wide dark wood frame" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Botanical print set</span>
+                <span class="card-note">Wide dark frame, cream mat</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="shadow">
+            <figure class="card">
+              <img src="images/shadow-2.png" alt="Three gold mask pendants mounted on navy panels in an ornate gold frame" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Three mask shadow box</span>
+                <span class="card-note">Ornate gold frame</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="crafts">
+            <figure class="card">
+              <img src="images/craft-2.png" alt="Silver metal mask with a cross-hatched lattice surface" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Lattice silver mask</span>
+                <span class="card-note">Hand-finished metalwork</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item is-placeholder" data-category="framing">
+            <figure class="card">
+              <img src="images/work-2.svg" alt="Abstract print in a walnut frame" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Walnut framed print</span>
+                <span class="card-note">Walnut frame</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="shadow">
+            <figure class="card">
+              <img src="images/shadow-3.png" alt="Tall shadow box with gold Adinkra symbol, mask and interlocking symbol on a pebble background" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Heritage shadow box</span>
+                <span class="card-note">Pebble background, dark frame</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="crafts">
+            <figure class="card">
+              <img src="images/craft-1.png" alt="Round solid-wood side table with splayed legs and a dark stained top" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Round wooden side table</span>
+                <span class="card-note">Solid wood, hand-finished</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item is-placeholder" data-category="framing">
+            <figure class="card">
+              <img src="images/work-3.svg" alt="Abstract artwork in a light oak frame" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Oak framed artwork</span>
+                <span class="card-note">Natural oak frame</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="shadow">
+            <figure class="card">
+              <img src="images/shadow-1.png" alt="Pair of gold woven ornaments mounted on dark green fabric in a black frame" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Ornament shadow box</span>
+                <span class="card-note">Black linen frame</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item" data-category="crafts">
+            <figure class="card">
+              <img src="images/craft-3.png" alt="Round woven basket made of natural straw" width="400" height="500" loading="lazy">
+              <figcaption>
+                <span class="card-title">Woven straw basket</span>
+                <span class="card-note">Handwoven</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>CraftHive</h2>
+        <p>Custom picture framing, shadow boxes and handcrafted gifts from a small studio in Weija, Accra.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#frame-preview-tool">Frame preview tool</a></li>
+          <li><a href="services.html#faq">FAQ</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Visit the studio</h2>
+        <p>Tuba Road, Weija Tollbooth<br>Accra, Ghana</p>
+        <p>Walk-ins welcome. Commissions open.</p>
+        <a href="contact.html">Contact us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Daniel Nhyira Donkor. A student practice project inspired by CraftHive. It is not the official website.</p>
+    </div>
+  </footer>
+</body>
+</html>

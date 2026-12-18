@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | CraftHive</title>
+  <meta name="description" content="Custom framing, shadow boxes and handicrafts from CraftHive in Weija, Accra.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">CraftHive</a>
+
+      <div class="header-actions">
+        <button class="button button--outline button--small" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+        <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page-header">
+      <h1>Services</h1>
+      <p>Three things we make, and a few questions we get asked often.</p>
+    </div>
+
+    <section class="section" aria-label="Our services">
+      <div class="container service-grid">
+        <article class="service" id="custom-framing">
+          <h2>Custom framing</h2>
+          <p>A frame made for the art you already own, or a framed print made from your favourite photo.</p>
+          <ul>
+            <li>Frames for photographs and artworks</li>
+            <li>Framed prints, delivered to your door</li>
+            <li>Choice of size and frame style</li>
+          </ul>
+        </article>
+
+        <article class="service" id="shadow-boxes">
+          <h2>Shadow boxes</h2>
+          <p>Deep frames that display keepsakes, memorabilia and culturally inspired pieces.</p>
+          <ul>
+            <li>Commissioned shadow boxes</li>
+            <li>Adinkra-inspired designs</li>
+            <li>Made to fit your keepsakes</li>
+          </ul>
+        </article>
+
+        <article class="service" id="handicrafts">
+          <h2>Handicrafts</h2>
+          <p>Personalised and handcrafted items for your home or as gifts.</p>
+          <ul>
+            <li>Laser engraving</li>
+            <li>Personalised wooden gifts</li>
+            <li>Handcrafted signs and decor</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="frame-preview-tool" aria-labelledby="tool-title">
+      <div class="container">
+        <h2 id="tool-title">Frame preview tool</h2>
+        <p class="section-intro">See how your photo looks in different frames. Your photo stays on your device and is not uploaded.</p>
+
+        <div class="tool">
+          <div class="tool-controls">
+            <div class="form-field">
+              <label for="photo-input">Choose a photo</label>
+              <input type="file" id="photo-input" accept="image/*">
+            </div>
+            <div class="form-field">
+              <label for="frame-colour">Frame colour</label>
+              <select id="frame-colour">
+                <option value="#2b2b2b">Black</option>
+                <option value="#6b4423">Walnut</option>
+                <option value="#c9a77a">Natural oak</option>
+                <option value="#f2f2f2">White</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="frame-width">Frame width</label>
+              <select id="frame-width">
+                <option value="10px">Slim</option>
+                <option value="16px" selected>Standard</option>
+                <option value="26px">Wide</option>
+              </select>
+            </div>
+            <p class="form-status" id="preview-status" role="status"></p>
+          </div>
+
+          <div class="preview-box">
+            <div class="preview-frame" id="preview-frame">
+              <img id="preview-image" alt="Your photo shown inside the chosen frame" hidden>
+              <p id="preview-empty">Choose a photo to see it framed.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <details>
+          <summary>Can I frame art I already own?</summary>
+          <p>Yes. Bring it to the studio or contact us, and we will design a frame to suit it.</p>
+        </details>
+        <details>
+          <summary>Do you take walk-ins?</summary>
+          <p>Yes, walk-ins are welcome during opening hours. Commissions are open too.</p>
+        </details>
+        <details>
+          <summary>Can you deliver my finished piece?</summary>
+          <p>Yes. We can deliver framed pieces to your door.</p>
+        </details>
+        <details>
+          <summary>How do I order a custom piece?</summary>
+          <p>Send us a message on the <a href="contact.html">contact page</a>, or visit the studio, and we will talk through what you have in mind.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>CraftHive</h2>
+        <p>Custom picture framing, shadow boxes and handcrafted gifts from a small studio in Weija, Accra.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html#frame-preview-tool">Frame preview tool</a></li>
+          <li><a href="services.html#faq">FAQ</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Visit the studio</h2>
+        <p>Tuba Road, Weija Tollbooth<br>Accra, Ghana</p>
+        <p>Walk-ins welcome. Commissions open.</p>
+        <a href="contact.html">Contact us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Daniel Nhyira Donkor. A student practice project inspired by CraftHive. It is not the official website.</p>
+    </div>
+  </footer>
+</body>
+</html>
